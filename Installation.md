@@ -36,3 +36,16 @@ Through the magic of open source software, [homebrew has aws-okta bottles](https
 ```
 brew install aws-okta
 ```
+
+# Unofficial methods, packages
+
+## Arch Linux AUR
+
+There is a package in the AUR that you can install manually or with any AUR helper. Example below
+using `yay`
+
+```
+yay -S aws-okta-bin
+```
+
+Shout out to https://github.com/wsny for maintaining this.
